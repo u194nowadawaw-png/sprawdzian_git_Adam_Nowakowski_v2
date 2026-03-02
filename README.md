@@ -1,0 +1,1 @@
+# sprawdzian_git_Adam_Nowakowski_v2
